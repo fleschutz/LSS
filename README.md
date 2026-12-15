@@ -2,7 +2,8 @@ Sums-of-Three-Cubes Solver
 ==========================
 This repo contains a C program to list simple solutions (LSS) for the equation: **x³ + y³ + z³ = n**
 
-Please note the sums of three cubes is a hard math problem, explained at: https://en.wikipedia.org/wiki/Sums_of_three_cubes and https://en.wikipedia.org/wiki/Diophantine_equation 
+Please note the sums of three cubes is a hard math problem, explained at: [https://en.wikipedia.org/wiki/Sums_of_three_cubes](https://en.wikipedia.org/wiki/Sums_of_three_cubes) and
+[https://en.wikipedia.org/wiki/Diophantine_equation](https://en.wikipedia.org/wiki/Diophantine_equation).
 
 ![image](Solutions/solution_for_33.jpg)
 
@@ -111,6 +112,6 @@ Want to get famous? Just solve one of these numbers. May the force be with you �
 * Create a Pull Request if you'd like to improve something.
 * Or just send your feedback to: markus.fleschutz [at] gmail.com
 
-📜 License & Copyright
------------------------
-This open source project is licensed under the CC0 license. All trademarks are the property of their respective owners.
+📜 License
+----------
+This open source project is licensed under the CC0 license.
