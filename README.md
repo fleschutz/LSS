@@ -114,4 +114,4 @@ Want to get famous? Just solve one of these numbers. May the force be with you ð
 
 ðŸ“œ License
 ----------
-This open source project is licensed under the CC0 license.
+*LSS* is released under the MIT license. [LICENSE](https://github.com/fleschutz/LSS/blob/main/LICENSE) carries the full text.
