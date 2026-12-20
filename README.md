@@ -17,9 +17,9 @@ Execute in a terminal window:   (requires a *C/C++ compiler* only)
 > ./mode <NUMBER>                             # replace <NUMBER> by the mode number (see below)
 ```
 
-Mode 1 - Calculate solution for given x,y,z values
---------------------------------------------------
-This mode calculates the result of: x³ + y³ + z³ for the given values of x, y, z. Note the following examples:
+Mode 1 - Calculate solution from x,y,z values
+---------------------------------------------
+This mode calculates the result of: x³ + y³ + z³ for the given x, y, z values. Note the following examples:
 
 * `./mode 1  2 3 4` returns: 2³ + 3³ + 4³ = 99
 * `./mode 1 -80538738812075974 80435758145817515 12602123297335631` returns: -80538738812075974³ + 80435758145817515³ + 12602123297335631³ = 42
